@@ -1,0 +1,25 @@
+# --- Fichiers trop volumineux ou non versionnes ---
+Livrables_NYSE_Investor_Studio/02_Video/
+Livrables_NYSE_Investor_Studio/03_Presentation/
+Livrables_NYSE_Investor_Studio/06_Rapport/
+*.mp4
+*.zip
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+
+# --- Divers ---
+.env
+.DS_Store
+Thumbs.db
+Livrables_NYSE_Investor_Studio/01_Plateforme/nyse-investor-studio/data/raw/
+Livrables_NYSE_Investor_Studio/01_Plateforme/nyse-investor-studio/web/src/.stage2.html
