@@ -1,4 +1,9 @@
 # NYSE Investor Studio — Projet ML Groupe 20
+NYSE Investor Studio est accessible en ligne, sans installation :
+https://studio-risque-portefeuille.netlify.app/
+
+Cinq espaces : Portefeuille, Marchés & données, Prévisions IA, Risque & analytique, Recherche & rapports. Données historiques NYSE 2010-2016, aucun conseil en investissement.
+Code source : Livrables_NYSE_Investor_Studio/01_Plateforme/nyse-investor-studio/.
 
 Modèles de diffusion probabilistes appliqués aux séries financières du jeu de données public
 **New York Stock Exchange 2010-2016** : au lieu de prédire une seule trajectoire de prix, les
@@ -57,11 +62,6 @@ pytest backend/tests
 # Tests du site
 cd web && npm install && npm test
 ```
-NYSE Investor Studio est accessible en ligne, sans installation :
-https://studio-risque-portefeuille.netlify.app/
-
-Cinq espaces : Portefeuille, Marchés & données, Prévisions IA, Risque & analytique, Recherche & rapports. Données historiques NYSE 2010-2016, aucun conseil en investissement.
-Code source : Livrables_NYSE_Investor_Studio/01_Plateforme/nyse-investor-studio/.
 
 ## Équipe
 
