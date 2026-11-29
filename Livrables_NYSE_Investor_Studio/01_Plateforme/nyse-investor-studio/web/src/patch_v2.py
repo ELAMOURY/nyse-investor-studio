@@ -1,0 +1,20 @@
+import re,json
+h=open('orig.html',encoding='utf-8').read()
+def rep(old,new,cnt=1):
+    global h
+    assert old in h,('missing',old[:60]); h=h.replace(old,new,cnt)
+rep('</style>',open('v2.css').read()+'</style>')
+rep('</head>','<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script></head>')
+rep('</nav>','</nav><div class="tape" id="tape" aria-label="Dernières clôtures"></div>')
+h=re.sub(r'<div class="hc">.*?</div></section>','<div class="hc"><svg viewBox="0 0 520 300" id="hero" role="img" aria-label="Chandeliers d’Apple sur 44 séances du jeu NYSE 2010–2016"></svg><p class="cap">Apple (AAPL), 44 dernières séances du jeu NYSE 2010–2016. Données historiques réelles, clôtures ajustées des fractionnements.</p></div></section>',h,flags=re.S)
+h=re.sub(r'<section id="caps" class="caps">.*?</section>','<section id="caps" class="caps"></section>',h,flags=re.S)
+rep("let D=synth(),H=[]","let D=null,H=[]")
+rep("opt={m:'mv',l:5,bps:10}","opt={m:'mv',l:5,bps:10,cap:1}")
+rep("<label>Coûts (pb)<input",'<label>Poids max par titre : <b>${fmt(opt.cap*100,0)} %</b><input type="range" min="10" max="100" step="5" value="${opt.cap*100}" oninput="this.previousElementSibling.textContent=this.value+\' %\'" onchange="opt.cap=this.value/100;render()"></label><label>Coûts (pb)<input')
+rep("<em>${o.u||''}</em></div>`","<em>${o.u||''}</em><button class=\"btn ghost sm\" onclick=\"explain(this)\">Expliquer</button><button class=\"btn ghost sm\" onclick=\"png(this)\">PNG</button></div>`")
+v2=open('v2a.js').read().replace("||isNaN(+r[1])===false&&D.T.includes(r[0])","")+open('v2b.js').read()+open('v2c.js').read()+open('varch.js').read()
+rep("initH();hero();render();",v2+"\nD=realD();initH();hero();tape();caps();render();boot();")
+real=open('../data/real.json').read(); mod=open('../data/models.json').read().replace('<','\\u003c')
+rep('<script>\nconst $=','<script>const REAL='+real+';const MODELS='+mod+';</script>\n<script>\nconst $=')
+open('.stage2.html','w',encoding='utf-8').write(h)
+print(len(h))

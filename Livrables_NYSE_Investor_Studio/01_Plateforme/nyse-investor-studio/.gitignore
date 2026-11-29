@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+node_modules/
+data/raw/
+data/checkpoints/*.pkl
+data/checkpoints/*.pt
+web/src/.stage2.html
+.env
+.DS_Store

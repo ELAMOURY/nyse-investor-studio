@@ -1,0 +1,4 @@
+/* ===== v6 : atelier de diffusion ===== */
+.stp{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}.stp input[type=range]{width:min(360px,60vw)}.stp .btn{padding:7px 14px}
+.dz2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}.dzn{font-variant-numeric:tabular-nums}
+.verdict{display:inline-block;border-radius:99px;padding:2px 10px;font-size:12.5px;border:1px solid var(--line)}.verdict.ok{border-color:var(--up);color:var(--up)}.verdict.no{border-color:var(--dn);color:var(--dn)}.verdict.mid{border-color:var(--p);color:var(--p)}

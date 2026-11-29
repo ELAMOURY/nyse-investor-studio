@@ -1,0 +1,4 @@
+/* ===== v5 : marchés étendus, backtest, risque avancé ===== */
+.scr{max-height:340px;overflow:auto;border:1px solid var(--line);border-radius:12px}.scr table{margin:0}.scr th{position:sticky;top:0;background:var(--card);z-index:1}.scr tr:hover td{background:color-mix(in srgb,var(--t) 7%,transparent)}.scr tr.sel td{background:color-mix(in srgb,var(--t) 14%,transparent)}
+.f input[type=search],.f input[type=text]{width:190px}.rcb{display:inline-block;height:8px;border-radius:4px;vertical-align:middle}
+.chip{font-size:12.5px}.pre{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 10px}
