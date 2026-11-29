@@ -6,7 +6,7 @@ Cinq espaces : Portefeuille, Marchés & données, Prévisions IA, Risque & analy
 
 Code source : Livrables_NYSE_Investor_Studio/01_Plateforme/nyse-investor-studio/.
 
-#Modèles de diffusion probabilistes appliqués aux séries financières du jeu de données public#
+#Modèles de diffusion probabilistes appliqués aux séries financières du jeu de données public
 **New York Stock Exchange 2010-2016** : au lieu de prédire une seule trajectoire de prix, les
 modèles échantillonnent une distribution complète de scénarios futurs, ce qui donne des
 intervalles de confiance exploitables pour la gestion du risque.
