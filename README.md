@@ -136,7 +136,7 @@ cd web && npm install && npm test
 
 ## 👥 Équipe
 
-**Projet ML — Groupe 20, 4 contributeurs.**
+**Projet ML — Groupe 20, 4 contributeurs : Mohamed El Amoury , Mohammed Habbani , Saad Adlani , Yassine Afoud**
 
 <sub>Données historiques NYSE 2010-2016 · aucun conseil en investissement</sub>
 
