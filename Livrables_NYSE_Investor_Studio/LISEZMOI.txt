@@ -1,0 +1,45 @@
+LIVRABLES DU PROJET
+Modèles de diffusion pour la prévision probabiliste et l'imputation de séries temporelles financières
+Données : jeu public NYSE 2010-2016. Modèles : TimeGrad (prévision) et CSDI (imputation).
+
+Équipe : Mohammed Habbani, Mohamed EL Amoury, Saad Adlani, Yassine Afoud
+École Centrale Casablanca, élève-ingénieur 3A, année universitaire 2026-2027
+
+CONTENU
+
+01_Plateforme/
+  DEPLOIEMENT_EN_LIGNE.pdf / .md                         Preuve et mode d'emploi du déploiement : la plateforme est en ligne sur
+                                                         https://studio-risque-portefeuille.netlify.app/
+  NYSE_Investor_Studio_ouvrir_dans_le_navigateur.html   La plateforme NYSE Investor Studio en un seul fichier :
+                                                         double-cliquer pour l'ouvrir dans un navigateur (aucune installation).
+  NYSE_Investor_Studio_Catalogue_utilisation.pdf        Catalogue d'utilisation : toutes les pages et fonctions.
+  nyse-investor-studio/                                  Projet complet : code source (web/, backend/, ml/),
+                                                         données (web/data/), tests (web/tests/), README.md et DEPLOIEMENT.md
+                                                         (mise en ligne en quelques minutes).
+
+02_Video/
+  Video_projet_complet_1080p.mp4                         Vidéo de 19 min 16 s, 1920x1080, voix off et sous-titres incrustés.
+                                                         Partie 1 (0:00-9:15) : projet, données, résultats.
+                                                         Partie 2 (9:25-19:16) : démonstration de la plateforme.
+
+03_Presentation/
+  Presentation_projet_diffusion_NYSE.pptx               Présentation PowerPoint (30 diapositives (dont une partie Interprétabilité)).
+  Presentation_projet_diffusion_NYSE.pdf                Même présentation en PDF.
+
+04_Notebooks_et_donnees/
+  EDA et pretraitement.ipynb                             Analyse exploratoire et prétraitement des données.
+  Prevision.ipynb                                        Prévision probabiliste avec TimeGrad : entraînement, évaluation, résultats.
+  Imputation.ipynb                                       Imputation avec CSDI : entraînement, évaluation, résultats.
+  New York Stock Exchange ( Data ).zip                   Données d'origine du jeu NYSE utilisées dans les notebooks.
+
+05_Interpretabilite/
+  06_Interpretabilite_TimeGrad_NYSE.ipynb               Étape 6 : interprétabilité et analyse des résultats de TimeGrad
+                                                         (permutation, SHAP, erreurs, volatilité, qualité des scénarios, avantages et limites).
+                                                         Notebook déjà exécuté, avec toutes les sorties.
+  donnees_pretraitees.csv                               Données prétraitées utilisées par le notebook.
+  artifacts/timegrad_bandes/                            Poids de TimeGrad (3 graines) et journal d'entraînement.
+  artifacts/interpretabilite/                           Figures (PNG), tables (CSV) et synthèse chiffrée (synthese_interpretabilite.md).
+  LISEZMOI.txt                                          Mode d'emploi pour réexécuter le notebook (environ 14 minutes).
+
+06_Rapport/
+  Rapport_projet_diffusion_NYSE.pdf                     Rapport de projet (44 pages) avec la page de garde de l'École Centrale Casablanca.
