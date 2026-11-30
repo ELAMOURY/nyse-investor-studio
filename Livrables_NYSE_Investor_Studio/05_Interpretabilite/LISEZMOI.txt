@@ -1,0 +1,11 @@
+Notebook d'interprétabilité — étape 6 (TimeGrad sur le NYSE)
+
+Fichiers
+  06_Interpretabilite_TimeGrad_NYSE.ipynb   notebook exécuté, avec toutes les sorties
+  donnees_pretraitees.csv                   données prétraitées (à côté du notebook)
+  artifacts/timegrad_bandes/                poids de TimeGrad (3 graines) + journal d'entraînement
+  artifacts/interpretabilite/               figures (PNG), tables (CSV) et synthese_interpretabilite.md
+
+Réexécuter : placer le CSV et le dossier artifacts à côté du notebook, puis "Tout exécuter" (environ 14 min sur 2 coeurs CPU).
+Dépendances : numpy, pandas, scipy, matplotlib, torch, shap ; "arch" est optionnelle.
+Les poids ont été régénérés à partir des données brutes : ils reproduisent le rapport à 0,5 % près (voir §1 du notebook).
